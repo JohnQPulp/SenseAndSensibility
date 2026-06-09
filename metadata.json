@@ -1,0 +1,15 @@
+{
+  "title": "Sense and Sensibility",
+  "shortTitle": "Sense and Sensibility",
+  "author": "Jane Austen",
+  "year": 1811,
+  "source": "https://standardebooks.org/ebooks/jane-austen/sense-and-sensibility",
+  "words": 119255,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/SenseAndSensibility",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+  "blurb": "foo",
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
+}
